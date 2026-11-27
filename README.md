@@ -5,7 +5,7 @@ A quiet bedroom air purifier made from a replacement cylindrical HEPA filter, a 
 **Illustrated assembly guide with an interactive 3D model:** https://sashago3.github.io/diy-air-purifier/
 (English · [Українська](https://sashago3.github.io/diy-air-purifier/uk.html) · [Polski](https://sashago3.github.io/diy-air-purifier/pl.html))
 
-![CAD preview](cad/preview.png)
+[![3D model of the assembled purifier](docs/img/purifier-3d.png)](https://sashago3.github.io/diy-air-purifier/)
 
 ## How it works
 
